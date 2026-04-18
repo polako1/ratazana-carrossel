@@ -1,0 +1,10 @@
+output/
+__pycache__/
+*.pyc
+.edge-render-profile/
+brand/avatar/*
+!brand/avatar/README.md
+brand/reference-images/*
+!brand/reference-images/README.md
+carousels/*/assets/*
+!carousels/exemplo-ansiedade/assets/README.md

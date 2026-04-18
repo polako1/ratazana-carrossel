@@ -1,0 +1,18 @@
+{
+  "brand_name": "Sua Marca",
+  "handle": "@suamarca",
+  "hero_tag": "conteudo estrategico",
+  "accent": "#e9f23a",
+  "paper": "#f4ede3",
+  "ink": "#151515",
+  "ink_soft": "#3c3833",
+  "headline_font": "Bebas Neue",
+  "body_font": "Inter",
+  "image_slots": [1, 2, 4, 6],
+  "avatar_path": "brand/avatar/avatar.jpg",
+  "reference_images": [
+    "brand/reference-images/modelo-01.jpg",
+    "brand/reference-images/modelo-02.jpg",
+    "brand/reference-images/modelo-03.jpg"
+  ]
+}
